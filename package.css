@@ -1,0 +1,56 @@
+.container-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container-content {
+  width: 100%;
+  margin: 0 auto;
+  border: 2px solid #4a4a4a;
+  padding: 20px;
+}
+
+.btn-primary {
+  color: #000;
+  background-color: rgb(252, 246, 246);
+  font-size: 1.5rem;
+  border: 3px solid #3f3f3f;
+  padding: 10px 20px;
+}
+
+.container-1 img {
+  max-width: 90%;
+  height: min-content;
+  margin: 70px;
+}
+
+.container-1 {
+  text-align: center;
+  border: 3px solid #3f3f3f;
+}
+
+.col-md-8 {
+  padding: 50px;
+}
+
+.container-2 {
+  text-align: center;
+  border: 3px solid #3f3f3f;
+}
+
+.col-md-4 {
+  max-width: 100%;
+  height: min-content;
+  margin-top: 5%;
+}
+
+.container-3 {
+  text-align: center;
+  border: 3px solid #3f3f3f;
+}
+
+.col-md-7 {
+  max-width: 100%;
+  height: min-content;
+  margin-top: 6%;
+}

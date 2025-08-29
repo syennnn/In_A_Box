@@ -1,0 +1,15 @@
+/* log on form css */
+.login-form{
+    width: 50vw;
+    background-color: antiquewhite;
+    padding: 30px;
+}
+
+@media (max-width: 600px) {
+    .login-form{
+    width: 80vw;
+    background-color: antiquewhite;
+    padding: 30px;
+    
+}
+}

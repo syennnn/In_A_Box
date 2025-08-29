@@ -1,0 +1,19 @@
+/* Product 1 css */
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.centered-container {
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-container {
+  padding: 50px 0;
+  text-align: center;
+}

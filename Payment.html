@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Payment</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
+      integrity="sha384-r3udLN+Ra5M2spwB35w2Zd5k8DkCErnh1C6cOCb2NPyBlR5nxyQF5liK52EPWNNB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="payment.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+    }
+    h1,
+    p, h4
+    li {
+      color: black;
+    }
+  </style> -->
+  </head>
+
+  <body>
+    <nav class="navbar navbar-inverse navbar-expand-lg navbar-light myNav">
+      <!-- Brand/logo -->
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <a class="navbar-brand" href="#">
+            <a href="Home.html">
+              <img src="Images/logo.png" alt="logo" style="width: 100px" />
+            </a>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#collapsibleNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="Home.html"
+                ><span class="mynav-link">Home</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Menu.html"
+                ><span class="mynav-link">Menu</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Product0.html"
+                ><span class="mynav-link">Product</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Package0.html"
+                ><span class="mynav-link">Package</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Account.html"
+                ><span class="mynav-link">Account</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Aboutus.html"
+                ><span class="mynav-link">About Us</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="SignUp.html"
+                ><span class="glyphicon glyphicon-user">Sign Up</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="LogIn.html"
+                ><span class="glyphicon glyphicon-log-in">Log In</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <br />
+
+    <div class="address-form">
+      <h2>Address</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="phone">Phone Number:</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          pattern="[0-9]{10}"
+          placeholder="1234567890"
+          required
+        />
+
+        <label for="street">Street:</label>
+        <input type="text" id="street" name="street" required />
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" required />
+
+        <label for="state">State:</label>
+        <input type="text" id="state" name="state" required />
+
+        <label for="zip">Zip Code:</label>
+        <input
+          type="text"
+          id="zip"
+          name="zip"
+          pattern="[0-9]{5}"
+          placeholder="12345"
+          required
+        />
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="row">
+      <div class="col-md-7">
+        <div class="container-1">
+          <form>
+            <label for="name">Card Number:</label>
+            <input
+              type="text"
+              id="cardNumber"
+              name="cardNumber"
+              placeholder="1234 5678 9012 3456"
+              required
+            />
+
+            <label for="phone">Expiration date:</label>
+            <input
+              type="text"
+              id="expirationDate"
+              name="expirationDate"
+              placeholder="MM/YYYY"
+              required
+            />
+
+            <label for="street">Security code CVV:</label>
+            <input type="text" id="cvv" name="cvv" placeholder="CVV" required />
+            <a href="Response.html">
+              <button type="submit">Submit</button>
+            </a>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <div class="container-fluid">
+          <div class="container-2">
+            <div class="order-summary">
+              <h2>Order Summary</h2>
+              <br />
+
+              <div class="item">
+                <p>
+                  Product Name 1 <br />Quantity: 2 __________ Price per unit:
+                  $10.00 <br />Total: $20.00
+                </p>
+              </div>
+
+              <div class="item">
+                <p>
+                  Product Name 2 <br />Quantity: 1 __________ Price per unit:
+                  $15.00 <br />Total: $15.00
+                </p>
+              </div>
+
+              <div class="item">
+                <p>
+                  Product Name 3 <br />Quantity: 1 __________ Price per unit:
+                  $45.00 <br />Total: $80.00
+                </p>
+              </div>
+
+              <div class="total">
+                <p>Order Total: $35.00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <!-- Footer -->
+  <footer>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="footer-vertical col-6">
+          <ul>
+            <li><a href="Q&A.html">Q&A</a></li>
+            <li><a href="CustomerFeedback.html">Customer Feedback</a></li>
+            <li><a href="#">Follow us</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media Icons -->
+
+        <div class="social-icons col-6">
+          <a href="#"><img src="Images/Facebook.png" alt="Facebook" /></a>
+          <a href="#"><img src="Images/Instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="Images/X.png" alt="X" /></a>
+          <a href="#"><img src="Images/discord.png" alt="Discord" /></a>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom Links -->
+    <div class="bottom-links">
+      <a href="Accessibility.html">Accessibility</a>
+      <a href="TermsandConditions.html">Terms and Conditions</a>
+      <a href="PrivacyPolicy.html">Privacy Policy</a>
+      <p>
+        If you are using a screen reader and are having problems using this
+        website, please call <959 428 591 936>for assistance.
+      </p>
+      <p>© IN A BOX, LLC 2023</p>
+    </div>
+  </footer>
+</html>

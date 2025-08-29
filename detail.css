@@ -1,0 +1,13 @@
+/* detail page css */
+.meal-image,
+.nutritional-value-image {
+  width: 100%;
+  max-width: 100%;
+  margin: 20px 0;
+}
+.add-to-cart-button {
+  display: block;
+  margin: 20px auto;
+  padding: 15px 30px; 
+  font-size: 18px; 
+}

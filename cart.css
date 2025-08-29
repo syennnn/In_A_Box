@@ -1,0 +1,44 @@
+
+.container {
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid #aaffe8;
+    background-color: #ffc592;
+}
+
+.cart-content-2 {
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.btn-black {
+    color: #000;
+    background-color:rgb(252, 246, 246);
+    font-size: 1.5rem; 
+    border: 3px solid #000;
+    padding: 5px 10px;
+}
+
+.container-image{
+    position: relative;
+    text-align: start;
+    color: #000000;
+    
+}
+
+.top-left {
+    position: absolute;
+    top: 70px; 
+    left: 100px;
+    color: #242020; 
+    font-size: 50px;
+    font-weight: bold; 
+}
+
+.container-80 {
+    width: 90%;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+}

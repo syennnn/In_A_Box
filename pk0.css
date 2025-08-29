@@ -1,0 +1,23 @@
+
+  /* package 0 css */
+  .container {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    text-align: center;
+  }
+  
+  .container img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .container h2 {
+    color: #333;
+    margin: 10px 0;
+  }
+  
+  .container p {
+    color: #666;
+    line-height: 1.6;
+  }

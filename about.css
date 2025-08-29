@@ -1,0 +1,23 @@
+/* about us page css */
+.about-container {
+    padding: 50px 0;
+    text-align: center;
+    border: 2px solid black;
+  }
+  .company-intro {
+    background-color: #E8F6EF; /* Light greenish */
+  }
+  .our-team {
+    background-color: #F7EBE8; /* Light pinkish */
+  }
+  .contact-us {
+    background-color: #E7E8F4; /* Light bluish */
+  }
+  .contact-info {
+    list-style: none;
+    padding: 0;
+  }
+  .contact-info li {
+    margin-bottom: 10px;
+  }
+  

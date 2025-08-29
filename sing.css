@@ -1,0 +1,15 @@
+/* sing up form css */
+.Signup-form{
+    width: 50vw;
+    background-color: antiquewhite;
+    padding: 30px;
+  }
+  
+  @media (max-width: 600px) {
+    .Signup-form{
+    width: 80vw;
+    background-color: antiquewhite;
+    padding: 30px;
+    
+  }
+  }

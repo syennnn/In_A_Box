@@ -1,0 +1,15 @@
+/* response css */
+.container {
+    position: relative;
+    text-align: start;
+    color: #fffbfb;
+  }
+  
+.bottom-left {
+position: absolute;
+bottom: 1px;
+left: 400px;
+ transform: translate(-50%, -50%);
+ font-weight: bold;
+ font-size: 40px;
+}
